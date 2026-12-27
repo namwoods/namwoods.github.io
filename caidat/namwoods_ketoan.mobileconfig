@@ -652,7 +652,7 @@
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
-			<string>Kế toán</string>
+			<string>NW Kế toán</string>
 			<key>PayloadDisplayName</key>
 			<string>NamWoods Kế toán</string>
 			<key>PayloadIdentifier</key>

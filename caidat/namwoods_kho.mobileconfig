@@ -633,7 +633,7 @@
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
-			<string>Kho</string>
+			<string>NW Kho</string>
 			<key>PayloadDisplayName</key>
 			<string>NamWoods Kho</string>
 			<key>PayloadIdentifier</key>

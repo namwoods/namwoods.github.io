@@ -663,7 +663,7 @@
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
-			<string>Gia công</string>
+			<string>NW Gia công</string>
 			<key>PayloadDisplayName</key>
 			<string>NamWoods Gia công</string>
 			<key>PayloadIdentifier</key>

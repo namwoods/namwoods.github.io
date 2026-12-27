@@ -640,7 +640,7 @@
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
-			<string>Lạng</string>
+			<string>NW Lạng</string>
 			<key>PayloadDisplayName</key>
 			<string>NamWoods Lạng</string>
 			<key>PayloadIdentifier</key>
@@ -1285,7 +1285,7 @@
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
-			<string>Kho</string>
+			<string>NW Kho</string>
 			<key>PayloadDisplayName</key>
 			<string>NamWoods Kho</string>
 			<key>PayloadIdentifier</key>
@@ -1947,7 +1947,7 @@
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
-			<string>Bán hàng</string>
+			<string>NW Bán hàng</string>
 			<key>PayloadDisplayName</key>
 			<string>NamWoods Bán hàng</string>
 			<key>PayloadIdentifier</key>
@@ -2622,7 +2622,7 @@
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
-			<string>Gia công</string>
+			<string>NW Gia công</string>
 			<key>PayloadDisplayName</key>
 			<string>NamWoods Gia công</string>
 			<key>PayloadIdentifier</key>
@@ -3286,7 +3286,7 @@
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
-			<string>Kế toán</string>
+			<string>NW Kế toán</string>
 			<key>PayloadDisplayName</key>
 			<string>NamWoods Kế toán</string>
 			<key>PayloadIdentifier</key>
@@ -3974,7 +3974,7 @@
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
-			<string>GĐ</string>
+			<string>NW GĐ</string>
 			<key>PayloadDisplayName</key>
 			<string>NamWoods GĐ</string>
 			<key>PayloadIdentifier</key>
